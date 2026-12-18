@@ -1,4 +1,4 @@
-# CDT — Célula de Desenvolvimento Tecnológico | UFCA Hub
+
 
 **Consolidação documental 0.1 — 18/12/2026**  
 
